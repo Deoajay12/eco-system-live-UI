@@ -1,0 +1,7 @@
+[
+    { "name": "Frozen yoghurt", "email": "fro@gmail.com", "mobile": 9875446654, "address": "Madurai", "pincode": 765765 },
+    { "name": "Ice cream sandwich", "email": "fro@gmail.com", "mobile":  9875446654, "address": "Madurai", "pincode": 765765},
+    { "name": "Eclair", "email": "fro@gmail.com", "mobile":9875446654, "address": "Madurai", "pincode": 765765 },
+    { "name": "Cupcake", "email": "fro@gmail.com", "mobile":9875446654, "address": "Madurai", "pincode": 765765 },
+    { "name": "Gingerbread", "email": "fro@gmail.com", "mobile": 9875446654, "address": "Madurai", "pincode": 765765 }
+  ]

@@ -1,0 +1,287 @@
+.map-div-bg {
+    position: relative;
+    height: 580px;
+    text-align: center;
+}
+
+.Viluppuram {
+    position: absolute;
+    right: 163px;
+    top: 82px;
+}
+
+.Mayiladuthurai {
+    position: absolute;
+    right: 180px;
+    top: 188px;
+}
+
+.Ariyalur {
+    position: absolute;
+    right: 215px;
+    top: 192px;
+}
+
+.Perambalur {
+    position: absolute;
+    right: 248px;
+    top: 180px;
+}
+
+.Chengalpattu {
+    position: absolute;
+    right: 138px;
+    top: 33px;
+}
+
+.Chennai {
+    position: absolute;
+    right: 131px;
+    top: 2px;
+}
+
+.Thiruvallur {
+    position: absolute;
+    right: 129px;
+    top: -32px;
+}
+
+.Kancheepuram {
+    position: absolute;
+    right: 145px;
+    top: 19px;
+}
+
+.Ranipet {
+    position: absolute;
+    right: 186px;
+    top: 4px;
+}
+
+.Vellore {
+    position: absolute;
+    right: 235px;
+    top: 8px;
+}
+
+.Tiruvannamalai {
+    position: absolute;
+    right: 189px;
+    top: 41px;
+}
+
+.Tirupathur {
+    position: absolute;
+    right: 279px;
+    top: 34px;
+}
+
+.Krishnagiri {
+    position: absolute;
+    right: 300px;
+    top: 35px;
+}
+
+.Dharmapuri {
+    position: absolute;
+    right: 293px;
+    top: 76px;
+}
+
+.Kallakurichi {
+    position: absolute;
+    right: 221px;
+    top: 121px;
+}
+
+.Cuddalore {
+    position: absolute;
+    right: 185px;
+    top: 144px;
+}
+
+.Salem {
+    position: absolute;
+    right: 283px;
+    top: 131px;
+}
+
+.Erode {
+    position: absolute;
+    right: 377px;
+    top: 133px;
+}
+
+.Nilgiris {
+    position: absolute;
+    right: 471px;
+    top: 156px;
+}
+
+.Thanjavur {
+    position: absolute;
+    right: 211px;
+    top: 216px;
+}
+
+.Tiruvarur {
+    position: absolute;
+    right: 192px;
+    bottom: 274px;
+}
+
+.Nagapattinam {
+    position: absolute;
+    right: 177px;
+    bottom: 266px;
+}
+
+.Tiruchirappalli {
+    position: absolute;
+    right: 268px;
+    bottom: 274px;
+}
+
+.Namakkal {
+    position: absolute;
+    right: 320px;
+    top: 171px;
+}
+
+.Karur {
+    position: absolute;
+    right: 311px;
+    top: 225px;
+}
+
+.Tiruppur {
+    position: absolute;
+    right: 383px;
+    top: 194px;
+}
+
+.Coimbatore {
+    position: absolute;
+    right: 453px;
+    top: 190px;
+}
+
+.Dindigul {
+    position: absolute;
+    right: 338px;
+    bottom: 243px;
+}
+
+.Pudukkottai {
+    position: absolute;
+    right: 241px;
+    bottom: 222px;
+}
+
+.Madurai {
+    position: absolute;
+    right: 323px;
+    bottom: 192px;
+}
+
+.Theni {
+    position: absolute;
+    right: 404px;
+    bottom: 188px;
+}
+
+.Sivagangai {
+    position: absolute;
+    right: 264px;
+    bottom: 186px;
+}
+
+.Ramanathapuram {
+    position: absolute;
+    right: 222px;
+    bottom: 140px;
+}
+
+.Virudhunagar {
+    position: absolute;
+    right: 328px;
+    bottom: 153px;
+}
+
+.Tenkasi {
+    position: absolute;
+    right: 384px;
+    bottom: 111px;
+
+}
+
+.Thoothukudi {
+    position: absolute;
+    right: 333px;
+    bottom: 57px;
+}
+
+.Tirunelveli {
+    position: absolute;
+    right: 380px;
+    bottom: 41px;
+}
+
+.Kanyakumari {
+    position: absolute;
+    right: 416px;
+    bottom: 38px;
+}
+
+.Chennai_hub {
+    position: absolute;
+    right: 43px;
+    top: -32px;
+}
+
+.Hosur_hub {
+    position: absolute;
+    right: 187px;
+    top: 3px;
+}
+
+.Cuddalore_hub {
+    position: absolute;
+    right: 83px;
+    top: 41px;
+}
+.Salem_hub{
+    position: absolute;
+    right: 283px;
+    top: 132px;
+}
+.Erode_hub{
+    position: absolute;
+    right: 377px;
+    top: 133px;
+}
+.Coimbatore_hub{
+    position: absolute;
+    right: 453px;
+    top: 156px;
+}
+.Tiruchirappalli_hub{
+    position: absolute;
+    right: 151px;
+    bottom: 274px;
+}
+.Thanjavur_hub{
+    position: absolute;
+    right: 177px;
+    top: 190px;
+}
+.Madurai_hub{
+    position: absolute;
+    right: 236px;
+    bottom: 153px;
+}
+.Tirunelveli_hub{
+    position: absolute;
+    right: 221px;
+    bottom: 36px;
+}

@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "mainMenuName": "STARTUP LITERACY",
+        "mainMenuLogo": "/images/icon/icon-1.png",
+        "path": "explore/Literacy",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "Learning & Development",
+                "path": "/initiative/literacy/learningdevelopment"
+            },
+            {
+                "subMenuName": "InnovateTN - FabLabs",
+                "path": "/initiative/literacy/innovatetnfablabs"
+            },
+            {
+                "subMenuName": "Hackathon",
+                "path": "/initiative/literacy/hackathon"
+            },
+            {
+                "subMenuName": "MentorTN",
+                "path": "/initiative/literacy/mentortn/home"
+            },
+            {
+                "subMenuName": "Brand Labs",
+                "path": "/initiative/literacy/startuptnbrandlabs"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "mainMenuName": "INNOVATION LANDSCAPE",
+        "mainMenuLogo": "/images/icon/icon-2.png",
+        "path": "explore/Innovation",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "Open Innovation",
+                "path": "/initiative/innovation/openinnovation"
+            },
+            {
+                "subMenuName": "Hackathon",
+                "path": "/initiative/innovation/hackathon"
+            },
+            {
+                "subMenuName": "InnovateTN - FabLabs",
+                "path": "/initiative/innovation/innovatetnfablabs"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "mainMenuName": "FUND RAISE",
+        "mainMenuLogo": "/images/icon/icon-3.png",
+        "path": "explore/Funding",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "TANFUND",
+                "path": "/initiative/funding/tanfund"
+            },
+            {
+                "subMenuName": "TANSEED",
+                "path": "/initiative/funding/tanseed"
+            },
+            {
+                "subMenuName": "Conventional Institutions Engagement",
+                "path": "/initiative/funding/conventionalInstitutions"
+            },
+            {
+                "subMenuName": "AngelsTN",
+                "path": "/initiative/funding/tamilangels"
+            },
+            {
+                "subMenuName": "Startup Thamizha",
+                "path": "/initiative/funding/startupthamizha"
+            },
+            {
+                "subMenuName": "TN SC/ST Startup Fund",
+                "path": "/sc-st-fund"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "mainMenuName": "MARKET ACCESS",
+        "mainMenuLogo": "/images/icon/icon-4.png",
+        "path": "explore/Market",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "BeyondTN",
+                "path": "/initiative/marketaccess/beyondtn"
+            },
+            {
+                "subMenuName": "S2G",
+                "path": "/initiative/marketaccess/s2g"
+            },
+            {
+                "subMenuName": "LaunchPad",
+                "path": "/initiative/marketaccess/launchpad"
+            },
+            {
+                "subMenuName": "Brand Labs",
+                "path": "/initiative/marketaccess/startuptnbrandlabs"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "mainMenuName": "SUPPORT SERVICES",
+        "mainMenuLogo": "/images/icon/icon-5.png",
+        "path": "explore/Support",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "Helpline - Bi-Lingual Call Centre",
+                "path": "/initiative/support/Bilingualcall"
+            },
+            {
+                "subMenuName": "Venture Lab",
+                "path": "/initiative/support/venturelab"
+            },
+            {
+                "subMenuName": "Smart Card",
+                "path": "/initiative/support/smartcard"
+            },
+            {
+                "subMenuName": "Smart Card Service Partners",
+                "path": "/initiative/support/smartcard/service"
+            },
+            {
+                "subMenuName": "Sectoral Forum",
+                "path": "/initiative/support/sectoralforum"
+            },
+            
+            {
+                "subMenuName": "Accelerator Programs",
+                "path": "/initiative/support/accelerator"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "mainMenuName": "ECOSYSTEM STAKEHOLDERS",
+        "mainMenuLogo": "/images/icon/icon-6.png",
+        "path": "explore/Ecosystem Stakeholders",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "MentorTN",
+                "path": "/initiative/ecosystemstakeholders/mentortn/home"
+            },
+            {
+                "subMenuName": "AngelsTN",
+                "path": "/initiative/ecosystemstakeholders/tamilangels"
+            },
+            {
+                "subMenuName": "Sectoral Forum",
+                "path": "/initiative/ecosystemstakeholders/sectoralforum"
+            },
+            {
+                "subMenuName": "S2G",
+                "path": "/initiative/ecosystemstakeholders/s2g"
+            },
+            {
+                "subMenuName": "Scaleup Incubators",
+                "path": "/initiative/ecosystemstakeholders/scaleupincubationsupport"
+            },
+            {
+                "subMenuName": "Catalyst",
+                "path": "/initiative/ecosystemstakeholders/tncatalyst"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "mainMenuName": "EQUITABLE GROWTH",
+        "mainMenuLogo": "/images/icon/icon-7.png",
+        "path": "explore/Equitable Growth",
+        "more": "Know More",
+        "subMenu": [
+            {
+                "subMenuName": "TANSEED",
+                "path": "/initiative/equitable/tanseed"
+            },
+            {
+                "subMenuName": "Regional Hubs",
+                "path": "/initiative/equitable/emergingsector"
+            },
+            {
+                "subMenuName": "TN SC/ST Startup Fund",
+                "path": "/sc-st-fund"
+            },
+            {
+                "subMenuName": "Venture Lab",
+                "path": "/initiative/equitable/venturelab"
+            }
+        ]
+    }
+]

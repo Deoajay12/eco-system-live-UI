@@ -1,0 +1,56 @@
+<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="38" height="38" fill="#1E1E1E"/>
+<g id="Home Page">
+<path d="M-3644 -7566C-3644 -7567.1 -3643.1 -7568 -3642 -7568H2358C2359.1 -7568 2360 -7567.1 2360 -7566V892C2360 893.104 2359.1 894 2358 894H-3642C-3643.1 894 -3644 893.104 -3644 892V-7566Z" fill="#444444"/>
+<path d="M-3642 -7567H2358V-7569H-3642V-7567ZM2359 -7566V892H2361V-7566H2359ZM2358 893H-3642V895H2358V893ZM-3643 892V-7566H-3645V892H-3643ZM-3642 893C-3642.55 893 -3643 892.552 -3643 892H-3645C-3645 893.657 -3643.66 895 -3642 895V893ZM2359 892C2359 892.553 2358.55 893 2358 893V895C2359.66 895 2361 893.657 2361 892H2359ZM2358 -7567C2358.55 -7567 2359 -7566.55 2359 -7566H2361C2361 -7567.66 2359.66 -7569 2358 -7569V-7567ZM-3642 -7569C-3643.66 -7569 -3645 -7567.66 -3645 -7566H-3643C-3643 -7566.55 -3642.55 -7567 -3642 -7567V-7569Z" fill="white" fill-opacity="0.1"/>
+<g id="Homepage" clip-path="url(#clip0_0_1)">
+<rect width="1440" height="6685" transform="translate(-820 -6560)" fill="white"/>
+<g id="Group 1707479467">
+<g id="Desktop - 12" clip-path="url(#clip1_0_1)">
+<rect width="1440" height="502" transform="translate(-820 -377)" fill="url(#paint0_linear_0_1)"/>
+<g id="Rectangle 2651" filter="url(#filter0_f_0_1)">
+<rect x="-820" y="-377" width="1440" height="703" fill="url(#paint1_linear_0_1)"/>
+</g>
+<g id="Landing Page" clip-path="url(#clip2_0_1)">
+<rect width="1440" height="703" transform="translate(-820 -377)" fill="#010A25"/>
+<g id="Group 1707478270">
+<g id="Group 1707478271">
+<g id="Group 1707478272">
+<path id="Vector" d="M19 0C8.54999 0 0 8.56525 0 19.1145C0 28.6526 6.95399 36.5693 16.036 38V24.6466H11.21V19.1145H16.036V14.8986C16.036 10.1104 18.867 7.4779 23.218 7.4779C25.289 7.4779 27.455 7.84035 27.455 7.84035V12.5522H25.061C22.705 12.5522 21.964 14.0211 21.964 15.5281V19.1145H27.246L26.391 24.6466H21.964V38C26.4411 37.29 30.5181 34.9964 33.4588 31.5331C36.3994 28.07 38.0102 23.6653 38 19.1145C38 8.56525 29.45 0 19 0Z" fill="white"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="Group 1707479405">
+<g id="Group 1707479181">
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_1" x="-1488" y="-1045" width="2776" height="2039" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="334" result="effect1_foregroundBlur_0_1"/>
+</filter>
+<linearGradient id="paint0_linear_0_1" x1="720" y1="0" x2="720" y2="502" gradientUnits="userSpaceOnUse">
+<stop stop-color="#10107A"/>
+<stop offset="1" stop-color="#1D1DE0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_1" x1="-820" y1="-377" x2="400.867" y2="599.867" gradientUnits="userSpaceOnUse">
+<stop stop-color="#060550"/>
+<stop offset="1" stop-color="#053FB4"/>
+</linearGradient>
+<clipPath id="clip0_0_1">
+<rect width="1440" height="6685" fill="white" transform="translate(-820 -6560)"/>
+</clipPath>
+<clipPath id="clip1_0_1">
+<rect width="1440" height="502" fill="white" transform="translate(-820 -377)"/>
+</clipPath>
+<clipPath id="clip2_0_1">
+<rect width="1440" height="703" fill="white" transform="translate(-820 -377)"/>
+</clipPath>
+</defs>
+</svg>

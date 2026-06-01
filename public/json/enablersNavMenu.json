@@ -1,0 +1,140 @@
+[
+    {
+        "id":1,
+        "mainMenuName":"STARTUP LITERACY",
+        "mainMenuLogo":"/images/icon/icon-1.png",
+        "path":"explore/Literacy",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"Learning & Development",
+                "path":"/initiative/literacy/learningdevelopment"
+            },
+            {
+                "subMenuName":"MentorTN",
+                "path":"/initiative/literacy/mentortn/home"
+            },
+            {
+                "subMenuName":"Brand Labs",
+                "path":"/initiative/literacy/startuptnbrandlabs"
+            }
+        ]
+    },
+    {
+        "id":2,
+        "mainMenuName":"INNOVATION LANDSCAPE",
+        "mainMenuLogo":"/images/icon/icon-2.png",
+        "path":"explore/Innovation",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"Open Innovation",
+                "path":"/initiative/innovation/openinnovation"
+            },
+            {
+                "subMenuName":"Tech Market Place",
+                "path":""
+            }
+        ]
+    },
+    {
+        "id":3,
+        "mainMenuName":"RAISE FUND",
+        "mainMenuLogo":"/images/icon/icon-3.png",
+        "path":"explore/Funding",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"TANSEED",
+                "path":"/initiative/funding/tanseed"
+            },
+            {
+                "subMenuName":"TANFUND",
+                "path":"/initiative/funding/tanfund"
+            },
+            {
+                "subMenuName":"AngelsTN",
+                "path":"/initiative/funding/tamilangels"
+            },
+            {
+                "subMenuName":"Startup Thamizha",
+                "path":"/initiative/funding/startupthamizha"
+            }
+        ]
+    },
+    {
+        "id":4,
+        "mainMenuName":"MARKET ACCESS",
+        "mainMenuLogo":"/images/icon/icon-4.png",
+        "path":"explore/Market",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"BeyondTN",
+                "path":"/initiative/marketaccess/beyondtn"
+            },
+            {
+                "subMenuName":"S2G",
+                "path":"/initiative/marketaccess/s2g"
+            },
+            {
+                "subMenuName":"Brand Labs",
+                 "path":"/initiative/marketaccess/startuptnbrandlabs"
+            }
+        ]
+    },
+    {
+        "id":5,
+        "mainMenuName":"SUPPORT SERVICES",
+        "mainMenuLogo":"/images/icon/icon-5.png",
+        "path":"explore/Support",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"Incubation",
+                "path":""
+            },
+            {
+                "subMenuName":"Acceleration Programs",
+                "path":"/initiative/support/accelerator"
+            },
+            {
+                "subMenuName":"MentorTN",
+                 "path":"/initiative/support/mentortn/home"
+            },
+            {
+                "subMenuName":"Co-Working Spaces",
+                 "path":""
+            },
+            {
+                "subMenuName":"Startup-SME IPO Support",
+                 "path":""
+            }
+        ]
+    },
+    {
+        "id":6,
+        "mainMenuName":"ECOSYSTEM STAKEHOLDERS",
+        "mainMenuLogo":"/images/icon/icon-6.png",
+        "path":"explore/Ecosystem Stakeholders",
+        "more":"Know More",
+        "subMenu": [
+            {
+                "subMenuName":"S2G",
+                "path":"/initiative/ecosystemstakeholders/s2g"
+            },
+            {
+                "subMenuName":"Catalyst",
+                "path":"/initiative/ecosystemstakeholders/tncatalyst"
+            },
+            {
+                "subMenuName":"MentorTN",
+                "path":"/initiative/ecosystemstakeholders/mentortn/home"
+            },
+            {
+                "subMenuName":"AngelsTN",
+                 "path":"/initiative/ecosystemstakeholders/tamilangels"
+            }
+        ]
+    }
+]

@@ -1,0 +1,78 @@
+{
+  "categories": [
+    {
+      "name": "Literacy",
+      "listImg": "/images/menu-list/list-menu1.png",
+      "items": [
+        "Learning & Development",
+        "InnovateTN",
+        "Hackathon",
+        "Certified Internship Programme",
+        "MentorTN",
+        "Brand Labs"
+        
+      ]
+    },
+    {
+      "name": "Innovation Landscape",
+      "listImg": "/images/menu-list/list-menu2.png",
+      "items": [
+        "Open Innovation",
+        "Tech MarketPlace",
+        "CoEs",
+        "FORT"
+      ]
+    },
+    {
+      "name": "Fund Raise",
+      "listImg": "/images/menu-list/list-menu3.png",
+      "items": [
+        "TANSEED",
+        "TN SC/ST Startup Fund",
+        "AngelsTN",
+        "Conventional Institutional Engagement",
+        "Startup Thamizha"
+      ]
+    },
+    {
+      "name": "Market Access",
+      "listImg": "/images/menu-list/list-menu4.png",
+      "items": ["BeyondTN", "S2G", "LaunchPad", "Brand Labs"]
+    },
+    {
+      "name": "Support Services",
+      "listImg": "/images/menu-list/list-menu5.png",
+      "items": [
+        "Bi-lingual Call Centre",
+        "StartupTN Smart Card",
+        "Venture Lab",
+        "MentorTN",
+        "Co-Working Spaces",
+        "Startup-SME",
+        "IPO Support"
+      ]
+    },
+    {
+      "name": "Ecosystem Stakeholders",
+      "listImg": "/images/menu-list/list-menu6.png",
+      "items": [
+        "S2G",
+        "Catalyst",
+        "CoEs",
+        "FORT",
+        "MentorTN",
+        "AngelsTN"
+      ]
+    },
+    {
+      "name": "Equitable Growth",
+      "listImg": "/images/menu-list/list-menu7.png",
+      "items": [
+        "SC/ST Startup Fund",
+        "Regional Hubs",
+        "TANSEED",
+        "Venture Lab"
+      ]
+    }
+  ]
+}

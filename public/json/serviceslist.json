@@ -1,0 +1,469 @@
+[
+  {
+    "tabId": 1,
+    "tabName": "Funding",
+    "iconImg": "/images/icon/Filter.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu1.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "TANSEED",
+        "deptName": "StartupTN",
+        "serviceDiscrption": "An equity seed investment to support early-stage startups, bridging funding gaps to scale operations and drive innovation.",
+        "path": "/initiative/funding/tanseed",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "TN SC/ST Startup Fund",
+        "deptName": "StartupTN",
+        "serviceDiscrption": "A Social Inclusion fund addressing financial exclusion by investing exclusively in startups founder by entrepreneurs belonging to marginalized communities.",
+        "path": "/sc-st-fund",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "TANFUND",
+        "deptName": "StartupTN",
+        "serviceDiscrption": "An AI based Investment - Matchmaking platform which aims to connect Founders from Tamil Nadu and Funding Agencies from across the globe",
+        "path": "/initiative/funding/tanfund",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 7,
+        "serviceName": "Innovation Voucher Program",        
+        "deptName": "EDII",
+        "serviceDiscrption": "Reality show where entrepreneurs pitch ideas to investors for funding, navigating tough negotiations for business partnerships and investments.",
+        "path": "",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 8,
+        "serviceName": "TN Emerging Sector Seed Fund",        
+        "deptName": "TNIFMC",
+        "serviceDiscrption": "Reality show where entrepreneurs pitch ideas to investors for funding, navigating tough negotiations for business partnerships and investments.",
+        "path": "/initiative/funding/emergingsector",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "AngelsTN",        
+        "deptName": "StartupTN",
+        "serviceDiscrption": "Simplifying investment for Tamil Nadu startups and Global Tamil Angel investors, fostering an inclusive community for cross-border collaboration.",
+        "path": "/initiative/funding/tamilangels",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 5,
+        "serviceName": "Conventional Institutions Engagement",
+        "deptName": "StartupTN",
+        "serviceDiscrption": "Providing specialized banking services tailored to support startups, such as offering startup-friendly loan products, business accounts with favorable terms, and financial advisory services.",
+        "path": "/initiative/funding/conventionalInstitutions",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 6,
+        "serviceName": "Startup Thamizha",        
+        "deptName": "StartupTN",
+        "serviceDiscrption": "Reality show where entrepreneurs pitch ideas to investors for funding, navigating tough negotiations for business partnerships and investments.",
+        "path": "/initiative/funding/startupthamizha",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 9,
+        "serviceName": "Industrial Innovation & Scaleup Grant",        
+        "deptName": "SIPCOT",
+        "serviceDiscrption": "Reality show where entrepreneurs pitch ideas to investors for funding, navigating tough negotiations for business partnerships and investments.",
+        "path": "",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 10,
+        "serviceName": "TN Green Climate Fund",        
+        "deptName": "TNIFMC",
+        "serviceDiscrption": "Reality show where entrepreneurs pitch ideas to investors for funding, navigating tough negotiations for business partnerships and investments.",
+        "path": "",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+      
+    ]
+  },
+  {
+    "tabId": 2,
+    "tabName": "Literacy",
+    "iconImg": "/images/icon/Book.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu2.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "L&D Portal",
+        "serviceDiscrption": "Empowering startups and aspirants with continuous learning to unlock team potential and business growth",
+        "path": "",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "InnovateTN",
+        "serviceDiscrption": "Driving state's innovation capacity by implementing frameworks within academic institutions to impact students, educators, and local industries.",
+        "path": "/initiative/literacy/innovatetnfablabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "Hackathon",
+        "serviceDiscrption": "A competitive innovation sprint where teams collaborate intensively to build disrupting solutions and present prototypes for predefined challenges.",
+        "path": "/initiative/literacy/hackathon",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 6,
+        "serviceName": "MentorTN",
+        "serviceDiscrption": "MentorTN bridges aspiring entrepreneurs with industry experts, fostering connections to navigate early ventures and overcome challenges for success",
+        "path": "/initiative/literacy/mentortn/home",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 7,
+        "serviceName": "Brand Labs",
+        "serviceDiscrption": "Educating aspiring entrepreneurs on branding strategies through expert insights and mentor-linked tutorials, enhancing their business identity and differentiation skills.",
+        "path": "/initiative/literacy/startuptnbrandlabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 3,
+    "tabName": "Support",
+    "iconImg": "/images/icon/Settings.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu3.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "Bi-lingual Call Centre",
+        "serviceDiscrption": "Supporting founders with expert guidance and support, available around the clock for navigating their entrepreneurship challenges and growth.",
+        "path": "/initiative/support/Bilingualcall",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "StartupTN Smart Card",
+        "serviceDiscrption": "Supporting startups with subsidized products and services, accelerating business growth effectively and affordably in their early stages.",
+        "path": "/initiative/support/smartcard",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "Venture Lab",
+        "serviceDiscrption": "Fostering inclusive economic growth and social impact by empowering marginalized communities through entrepreneurship and innovation-driven solutions.",
+        "path": "/initiative/support/venturelab",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "Accelerator Programs by StartupTN",
+        "serviceDiscrption": "A mentor-based program that provides intensive guidance, support and structure for a set period of time.",
+        "path": "/initiative/support/accelerator",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 5,
+        "serviceName": "Accelerator Programs by iTNT",
+        "serviceDiscrption": "A mentor-based program that provides intensive guidance, support and structure for a set period of time.",
+        "path": "/initiative/support/accelerator",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 6,
+        "serviceName": "MentorTN",
+        "serviceDiscrption": "MentorTN bridges aspiring entrepreneurs with industry experts, fostering connections to navigate early ventures and overcome challenges for success",
+        "path": "/initiative/support/mentortn/home",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 4,
+    "tabName": "Innovation",
+    "iconImg": "/images/icon/Bulb.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu4.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "Open Innovation",
+        "serviceDiscrption": "A platform which promotes innovation and acts as a bridge to connect Innovators from across the state with Corporates from across the Globe",
+        "path": "/initiative/innovation/openinnovation",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "InnovateTN",
+        "serviceDiscrption": "Driving state's innovation capacity by implementing frameworks within academic institutions to impact students, educators, and local industries.",
+        "path": "/initiative/innovation/innovatetnfablabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "Hackathon",
+        "serviceDiscrption": "A competitive innovation sprint where teams collaborate intensively to build disrupting solutions and present prototypes for predefined challenges.",
+        "path": "/initiative/innovation/hackathon",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 5,
+    "tabName": "Market",
+    "iconImg": "/images/icon/Circle.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu5.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "BeyondTN",
+        "serviceDiscrption": "Establishing Global Coordination Centres across the globe to attract investments, enhance soft landing and support Tamil Nadu startups, serving as facilitators and liaisons.",
+        "path": "/initiative/marketaccess/beyondtn",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "S2G",
+        "serviceDiscrption": "Unique market access initiative facilitates direct procurement from startups by government departments, injecting innovation in public sector",
+        "path": "/initiative/marketaccess/s2g",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "LaunchPad",
+        "serviceDiscrption": "A platform designed to help Startups gain initial offline and online market traction for their new Brands and Products on a public forum.",
+        "path": "/initiative/marketaccess/launchpad",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "Brand Labs",
+        "serviceDiscrption": "Educating aspiring entrepreneurs on branding strategies through expert insights and mentor-linked tutorials, enhancing their business identity and differentiation skills.",
+        "path": "/initiative/marketaccess/startuptnbrandlabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 6,
+        "serviceName": "Accelerator Programs by StartupTN",
+        "serviceDiscrption": "A mentor-based program that provides intensive guidance, support and structure for a set period of time.",
+        "path": "/initiative/marketaccess/accelerator",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 7,
+        "serviceName": "Accelerator Programs by iTNT",
+        "serviceDiscrption": "A mentor-based program that provides intensive guidance, support and structure for a set period of time.",
+        "path": "/initiative/marketaccess/accelerator",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 6,
+    "tabName": "Ecosystem Stakeholders",
+    "iconImg": "/images/icon/People.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu6.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "S2G",
+        "serviceDiscrption": "Unique market access initiative facilitates direct procurement from startups by government departments, injecting innovation in public sector",
+        "path": "/initiative/ecosystemstakeholders/s2g",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "Sectoral Forum",
+        "serviceDiscrption": "Each sectoral forum brings startups, R&D centers, academia, incubators, industry, mentors, investors, and government together to support startups from 30 sectors.",
+        "path": "/initiative/ecosystemstakeholders/sectoralforum",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "Catalyst",
+        "serviceDiscrption": "Catalyst is a platform dedicated to empowering incubators with the resources they need to understand best practices and scale effectively.",
+        "path": "/initiative/ecosystemstakeholders/tncatalyst",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "MentorTN",
+        "serviceDiscrption": "MentorTN bridges aspiring entrepreneurs with industry experts, fostering connections to navigate early ventures and overcome challenges for success",
+        "path": "/initiative/ecosystemstakeholders/mentortn/home",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 5,
+        "serviceName": "AngelsTN",
+        "serviceDiscrption": "Simplifying investment for Tamil Nadu startups and Global Tamil Angel investors, fostering an inclusive community for cross-border collaboration.",
+        "path": "/initiative/ecosystemstakeholders/tamilangels",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 7,
+        "serviceName": "Scaleup Incubators",
+        "serviceDiscrption": "An initiative to support Incubators with workshops, grants, and global best practices to enhance incubator sustainability and effectiveness.",
+        "path": "/initiative/ecosystemstakeholders/scaleupincubationsupport",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 7,
+    "tabName": "Equitable Growth",
+    "iconImg": "/images/icon/Root.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu7.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "Regional Hub",
+        "serviceDiscrption": "StartupTN has launched 10 regional hubs across the state to promote inclusive growth, and bring our services closer to the entrepreneurial minds of Tier II & Tier III Districts of the state.",
+        "path": "/initiative/equitable/emergingsector",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "SC/ST Startup Fund",
+        "serviceDiscrption": "A Social Inclusion fund addressing financial exclusion by investing exclusively in startups founder by entrepreneurs belonging to marginalized communities.",
+        "path": "/sc-st-fund",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "TANSEED",
+        "serviceDiscrption": "An equity seed investment to support early-stage startups, bridging funding gaps to scale operations and drive innovation.",
+        "path": "/initiative/equitable/tanseed",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "Venture Lab",
+        "serviceDiscrption": "Fostering inclusive economic growth and social impact by empowering marginalized communities through entrepreneurship and innovation-driven solutions.",
+        "path": "/initiative/equitable/venturelab",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  },
+  {
+    "tabId": 8,
+    "tabName": "Infrastructure",
+    "iconImg": "/images/icon/Root.png",
+    "tabImg": "/images/hun-images.png",
+    "investorConnect": "Investor Connect",
+    "value": "w 100x.VC",
+    "address": "StartupTN Office, Nandanam.",
+    "date": "10 May, 2024 - 10A.M",
+    "menulistImg": "/images/menu-list/list-menu7.png",
+    "serviceList": [
+      {
+        "serviceId": 1,
+        "serviceName": "Innovate TN",
+        "serviceDiscrption": "StartupTN has launched 10 regional hubs across the state to promote inclusive growth, and bring our services closer to the entrepreneurial minds of Tier II & Tier III Districts of the state.",
+        "path": "/initiative/infrastructure/innovatetnfablabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 2,
+        "serviceName": "SIPCOT Fort",
+        "serviceDiscrption": "A Social Inclusion fund addressing financial exclusion by investing exclusively in startups founder by entrepreneurs belonging to marginalized communities.",
+        "path": "",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 3,
+        "serviceName": "FABLABS",
+        "serviceDiscrption": "An equity seed investment to support early-stage startups, bridging funding gaps to scale operations and drive innovation.",
+        "path": "/initiative/infrastructure/innovatetnfablabs",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      },
+      {
+        "serviceId": 4,
+        "serviceName": "Regional hubs",
+        "serviceDiscrption": "Fostering inclusive economic growth and social impact by empowering marginalized communities through entrepreneurship and innovation-driven solutions.",
+        "path": "/initiative/infrastructure/emergingsector",
+        "logImg": "/images/LD-Web-Banner-1-2 1.png",
+        "loginname": "Sai Ranganathan"
+      }
+    ]
+  }
+]

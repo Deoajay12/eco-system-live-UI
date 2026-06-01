@@ -1,0 +1,740 @@
+.mentor-prof-img {
+  background: url("/images/mentor_bg.png") no-repeat 0px 0px;
+  width: 100%;
+  min-height: 212px;
+  background-size: cover;
+  position: relative;
+  border-radius: 10px 10px 0px 0px;
+  background-position: center;
+}
+
+.blur_css {
+  filter: blur(5px);
+}
+
+.ecosystem-prof-img {
+  width: 100%;
+  min-height: 212px;
+  background-size: cover;
+  position: relative;
+  border-radius: 10px 10px 0px 0px;
+  background-position: center;
+}
+
+.set-bg {
+  background: #ffffffbd;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 5px;
+  position: fixed;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+}
+
+.aleart-msg {
+  color: blue;
+  padding: 0px 5px;
+}
+
+.aleart-msg1 {
+  color: black;
+  padding: 0px 5px;
+}
+
+.marquee_a {
+  color: #ffc107 !important;
+  /* background: #ffffff42; */
+}
+
+.common-bg {
+  background: url("/images/Startup Ecosystem Enablers.png") no-repeat 0px 0px;
+}
+
+.common-bg2 {
+  background: url("/images/Profile/profile-banner.png") no-repeat 0px 0px;
+  width: 100%;
+  min-height: 212px;
+  background-size: cover;
+  position: relative;
+  border-radius: 10px 10px 0px 0px;
+  background-position: center;
+}
+
+.investor-bg {
+  background: url("/images/incubator-profile.png") no-repeat 0px 0px;
+}
+
+.accelartor-bg {
+  background: url("/images/accelarator.png") no-repeat 0px 0px;
+}
+
+.EDU-INST-bg {
+  background: url("/images/education.png") no-repeat 0px 0px;
+}
+
+.Business-bg {
+  background: url("/images/business.png") no-repeat 0px 0px;
+}
+
+.govt-bg {
+  background: url("/images/government.png") no-repeat 0px 0px;
+}
+
+.CORPORATE-bg {
+  background: url("/images/corporates.png") no-repeat 0px 0px;
+}
+
+.mentor_view_details {
+  padding: 15px 25px;
+  border: 1px solid gainsboro;
+  color: #02028a;
+  border-radius: 5px;
+  background: transparent;
+}
+
+.review-details {
+  display: flex;
+  border: 1px solid gainsboro;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+img.review_logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50px;
+  object-fit: contain;
+  border: 1px solid gainsboro;
+}
+
+/* dropdown css */
+.admin.dropdown {
+  position: relative;
+  /* width: 500px; */
+}
+
+.admin.dropdata {
+  position: relative;
+  /* width: 500px; */
+}
+
+/* .blog-res-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background: #00000014;
+    position: relative;
+} */
+.blog-details-bg {
+  position: relative;
+  text-align: center;
+  color: white;
+  /* Ensure text is white for visibility */
+}
+
+.image-container {
+  position: relative;
+}
+
+.blog-res-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  /* Black overlay with 50% opacity */
+  border-radius: 15px;
+}
+
+.blog-details-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  color: #fff;
+  /* White color for text */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  /* Optional: add text shadow for better readability */
+}
+
+.admin.dropdata-menu {
+  position: absolute;
+  width: 100%;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  z-index: 1000;
+  display: block !important;
+}
+
+.admin .dropdata-item {
+  padding: 8px;
+  cursor: pointer;
+  white-space: break-spaces;
+}
+
+.admin .dropdata-item:hover {
+  background-color: #f0f0f0;
+}
+
+.admin .dropdown-menu {
+  position: absolute;
+  width: 100%;
+  margin-top: 0px;
+  margin-left: 15px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  z-index: 1000;
+  display: block !important;
+}
+
+.admin .dropdown-menu-map {
+  position: absolute;
+  width: 97%;
+  margin-top: 0px;
+  margin-left: 2px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  z-index: 1000;
+  display: block !important;
+  height: 25vh;
+  overflow-y: auto;
+}
+
+
+.admin .dropdown-item {
+  padding: 8px;
+  cursor: pointer;
+  white-space: break-spaces;
+}
+
+.admin .dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+.set-red {
+  color: #eb3f3f;
+  background: #ffdada;
+}
+
+.set-green {
+  color: green;
+  background: #00800029;
+}
+
+.set-orange {
+  color: #dfa700;
+  background: #fff6dc;
+}
+
+img.are_you {
+  width: 110px;
+}
+
+.tab-header {
+  margin-bottom: 25px;
+}
+
+img.sml-logo {
+  width: 40px;
+  border-radius: 50px;
+  margin-left: 10px;
+}
+
+.abc p {
+  background: #1f3e81;
+  color: #fff;
+  padding: 20px 30px;
+  border-radius: 30px;
+  display: inline;
+}
+
+/* .progress-div{
+  display: flex;
+} */
+.progress-bar-budget {
+  height: 20px;
+  line-height: 20px;
+  text-align: center;
+  border-radius: 20px;
+  background: #0061d4;
+  font-size: 12px;
+  color: white;
+}
+
+.admin-department-box {
+  /* border: 1px solid gainsboro; */
+  padding: 25px;
+  /* border-radius: 15px; */
+}
+
+.input_background .ql-container {
+  min-height: 220px;
+}
+
+img.under-img {
+  width: 500px;
+}
+
+.bannerAct {
+  background-color: #eeeeee;
+  border-radius: 5px;
+}
+
+.user-brandnewlogo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid gainsboro;
+  cursor: pointer;
+}
+
+.setEdittd {
+  padding: 15px 0px;
+}
+
+.founder-profile-img img {
+  border-radius: 50%;
+  border: 1px solid gainsboro;
+}
+
+.founder-logo {
+  width: 70px !important;
+  height: 70px !important;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid gainsboro;
+}
+
+.userListDropdown {
+  width: 200px;
+}
+
+.set-add-box {
+  border: 1px solid gainsboro;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.flu-class h5 {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.flu-class ul li {
+  margin-bottom: 15px;
+}
+
+.flu-class p {
+  margin-bottom: 15px;
+}
+
+.flu-class a {
+  margin-bottom: 15px;
+}
+
+.banner-title-sector {
+  color: white;
+  margin-top: 25px;
+}
+
+.grievance_mechanism {
+  padding-top: 120px;
+}
+
+.header_grievance {
+  text-align: center;
+}
+
+.header_grievance button {
+  background-color: #02028a4f;
+  padding: 15px 25px;
+  border-radius: 40px;
+  border: none;
+  color: white;
+}
+
+.header_grievance h3 {
+  color: #02028a;
+  margin: 25px 0px;
+}
+
+.Officers_Grievances {
+  background: ghostwhite;
+  border-radius: 25px;
+  text-align: left;
+}
+
+.Officers_Grievances {
+  background: ghostwhite;
+  border-radius: 25px;
+  text-align: left;
+  padding: 15px;
+}
+
+.logo-siva {
+  width: 100px;
+  height: 100px;
+}
+
+.content_grievance {
+  text-align: center;
+  background: #ebebeb;
+  padding: 40px 50px;
+  border-radius: 25px;
+  margin-bottom: 30px;
+}
+
+span.colr_chane {
+  color: #253b80;
+  margin-right: 3px;
+}
+
+ul.discount_smart li {
+  list-style: url("/images/icon/discount_icon.png");
+}
+
+#awardRecognisation {
+  font-size: clamp(12px, 4vw, 22px);
+}
+
+.awards-recognitions-section {
+  background: black;
+  padding: 60px 0px 100px 0px;
+  color: white;
+}
+
+.award_span {
+  position: relative;
+}
+
+.award_span::before {
+  position: absolute;
+  top: 14px;
+  right: -40px;
+  width: 25px;
+  height: 5px;
+  background: #ffb100;
+  content: "";
+  border-radius: 25px;
+}
+
+img.Alarm_gif {
+  width: 200px;
+  margin-bottom: 25px;
+}
+
+.awards-images {
+  height: 55px;
+  display: grid;
+  align-items: center;
+}
+
+.awards-recognitions-div {
+  position: relative;
+}
+
+.awards-recognitions-div::after {
+  position: absolute;
+  top: 70px;
+  right: -10px;
+  width: 1px;
+  height: 110px;
+  background: #575757;
+  content: "";
+}
+
+.box_grid {
+  border: 1px solid gainsboro !important;
+  padding: 10px !important;
+  border-radius: 10px !important;
+}
+
+.price-div {
+  color: black;
+  font-size: 25px;
+  text-align: center;
+  height: 85px;
+}
+
+.price-div span {
+  font-size: 12px;
+}
+
+.publish-button.Mui-disabled {
+  cursor: not-allowed !important;
+  pointer-events: all !important;
+}
+
+button.button-smart2 {
+  width: 82px;
+  height: 33px;
+  background: #fa3a3a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  margin-right: 15px;
+}
+
+button.button-smart1 {
+  margin-right: 9px;
+  width: 82px;
+  height: 33px;
+  background: #5f9e5f;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
+
+.tanseed_7_img {
+  padding: 50px;
+  background: url("/images/TANSEED 7.0.png") !important;
+  background-position: center;
+  background-size: cover;
+  color: white;
+  height: 20vh;
+  width: 100%;
+}
+
+.modal_close-tanseed {
+  margin: 5px 10px;
+  position: absolute;
+  right: 6px;
+  top: 8px;
+  color: rgb(255, 255, 255);
+}
+
+.tender-details {
+  background: #ffffff24;
+  padding: 50px 95px;
+  border-radius: 25px;
+}
+
+.set-gray {
+  color: #b5b3b3;
+  text-decoration: underline;
+  margin-bottom: 0;
+}
+
+button.join-btn {
+  background: #ffbd00;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 5px;
+}
+
+.close-icon-tender {
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.tender-details h4 {
+  line-height: inherit;
+}
+
+.user-prof {
+  display: flex;
+  align-items: center;
+}
+
+.view-con {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .tender-div {
+    padding: 20px;
+  }
+
+  .tender-details {
+    padding: 50px 30px;
+  }
+}
+
+@media (max-width: 428px) {
+  .user-prof {
+    display: block !important;
+    text-align: center !important;
+    margin-top: 40px !important;
+  }
+
+  .view-con {
+    text-align: center;
+  }
+}
+
+@media (max-width: 426px) {
+  .user-prof {
+    display: block !important;
+    text-align: center !important;
+    margin-top: 40px !important;
+  }
+
+  .view-con {
+    text-align: center;
+  }
+}
+
+@media (max-width: 425px) {
+  .user-prof {
+    display: block !important;
+    text-align: center !important;
+    margin-top: 40px !important;
+  }
+
+  .view-con {
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .user-prof {
+    display: block !important;
+    text-align: center !important;
+    margin-top: 40px !important;
+  }
+
+  .view-con {
+    text-align: center;
+  }
+}
+
+@media (max-width: 320px) {
+  .tender-div {
+    padding: 10px;
+  }
+
+  .tender-details {
+    padding: 25px 10px;
+  }
+}
+
+.menuDiv {
+  /* border: 1px solid gainsboro; */
+  box-shadow: 0px 0px 25px #dcdcdc59;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.banner-sml {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.dropzone {
+  border: 2px dashed #d1d5db;
+  /* Gray-300 */
+  padding: 16px;
+  /* p-4 */
+  border-radius: 8px;
+  /* rounded-lg */
+  text-align: center;
+  /* text-center */
+  cursor: pointer;
+  /* cursor-pointer */
+  transition: background-color 0.2s ease-in-out;
+  /* Smooth hover effect */
+}
+
+.dropzone:hover {
+  background-color: #f3f4f6;
+  /* Gray-100 */
+}
+
+.dropzone p {
+  color: #6b7280;
+  /* Gray-500 */
+}
+
+.pertnerimgdiv {
+  position: relative;
+  z-index: 1;
+  border: 1px solid gainsboro;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.hover_delete_div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #0000006e;
+  z-index: 2;
+  display: grid !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 0;
+}
+
+.pertnerimgdiv:hover .hover_delete_div {
+  opacity: 1;
+}
+
+.hover_delete_btn {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+.hover_delete_btn:hover {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+.tnfestadmin .MuiTab-labelIcon {
+  min-height: auto !important;
+  align-items: center !important;
+  justify-content: start !important;
+  margin: 0 0 5px 0;
+  /* width: 100px; */
+}
+
+.tnfestadmin button.MuiButtonBase-root.MuiTab-root.MuiTab-textColorPrimary.Mui-selected {
+  background: #083fb2;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.pagepreviewmain {
+  margin-top: 15px;
+  border: 1px solid gainsboro;
+  padding: 15px;
+  border-radius: 15px;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.specker-images {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.partner-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 5px;
+}
+
+.admin-nav {
+  /* border: 1px solid gainsboro; */
+  /* border-radius: 50px; */
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+}

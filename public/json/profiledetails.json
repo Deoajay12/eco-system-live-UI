@@ -1,0 +1,184 @@
+[
+  {
+    "profileType": "STARTUP",
+    "profileName": "Startups",
+    "role": [
+      {
+        "roleValue": "DPIIT",
+        "roleName": "DPIIT Startup"
+      },
+      {
+        "roleValue": "NON-DPIIT",
+        "roleName": "Non-DPIIT Startup"
+      }
+    ]
+  },
+  {
+    "profileType": "ASPIRANT",
+    "profileName": "Aspirant (or) Individual",
+    "role": [
+      {
+        "roleValue": "STUDENT",
+        "roleName": "Student"
+      },
+      {
+        "roleValue": "EMPLOYEE",
+        "roleName": "Employee"
+      },
+      {
+        "roleValue": "TRADITIONAL-BUSINESS-OWNER",
+        "roleName": "Traditional Business Owner"
+      }
+    ]
+  },
+  {
+    "profileType": "MENTOR",
+    "profileName": "Mentors",
+    "role": [
+      {
+        "roleValue": "SMES",
+        "roleName": "Subject Matter Expert"
+      },
+      {
+        "roleValue": "MENTOR",
+        "roleName": "Mentor"
+      },
+      {
+        "roleValue": "INSTRUCTOR",
+        "roleName": "Instructor"
+      }
+    ]
+  },
+  {
+    "profileType": "STARTUP-ECO",
+    "profileName": "Startup Ecosystem Enablers",
+    "role": [
+      {
+        "roleValue": "INCUBATOR",
+        "roleName": "Incubator"
+      },
+      {
+        "roleValue": "ACCELARATOR",
+        "roleName": "Accelerator"
+      },
+      {
+        "roleValue": "EDU-INST",
+        "roleName": "Education Institution"
+      },
+      {
+        "roleValue": "BUSINESS-SOCIAL-FORM",
+        "roleName": "Business / Social Forums /Startup Community"
+      },
+      {
+        "roleValue": "GOVT-AGENCY",
+        "roleName": "Govt.Agency"
+      },
+      {
+        "roleValue": "CORPORATE",
+        "roleName": "Corporate"
+      },
+      {
+        "roleValue": "BANK",
+        "roleName": "Bank"
+      },
+      {
+        "roleValue": "MEDIA-AGENCY",
+        "roleName": "Media Agency"
+      },
+      {
+        "roleValue": "BLOGGER-INFLUENCER",
+        "roleName": "Blogger/Influencer"
+      },
+      {
+        "roleValue": "NGO",
+        "roleName": "NGO"
+      }
+    ]
+  },
+  {
+    "profileType": "INVESTOR",
+    "profileName": "Investors",
+    "role": [
+      {
+        "roleValue": "ANGEL-INVESTOR",
+        "roleName": "Angel Investor"
+      },
+      {
+        "roleValue": "VC-INST-INVESTOR",
+        "roleName": "VCs/Institutional Investor"
+      },
+      {
+        "roleValue": "ANGELNETWORKS-FAMILYOFFICE",
+        "roleName": "Angel Networks/Family Office"
+      },
+      {
+        "roleValue": "PRIVATE-EQUITY",
+        "roleName": "Private Equity"
+      },
+      {
+        "roleValue": "REVENUE-FINANCING",
+        "roleName": "Revenue Based Financing"
+      },
+      {
+        "roleValue": "VENTURE-DEBT",
+        "roleName": "Venture Debt"
+      }
+    ]
+  },
+  {
+    "profileType": "INNOVATOR",
+    "profileName": "Innovators",
+    "role": [
+      {
+        "roleValue": "INNOVATOR",
+        "roleName": "Innovator"
+      },
+      {
+        "roleValue": "RANDD-AGENCY",
+        "roleName": "R&D Agency"
+      },
+      {
+        "roleValue": "RESEARCHER",
+        "roleName": "Researcher"
+      }
+    ]
+  },
+  {
+    "profileType": "STARTUPS-SERVPROV",
+    "profileName": "Startups Service Providers",
+    "role": [
+      {
+        "roleValue": "LEGAL-COMP",
+        "roleName": "Legal & Compliance Services"
+      },
+      {
+        "roleValue": "CONSULT-ADVIS",
+        "roleName": "Consulting and Advisory Services"
+      },
+      {
+        "roleValue": "COWORK-SPACE",
+        "roleName": "Coworking Space"
+      },
+      {
+        "roleValue": "MAKER-SPACE",
+        "roleName": "Makerspace"
+      },
+      {
+        "roleValue": "FINANCIAL",
+        "roleName": "Financial Services"
+      },
+      {
+        "roleValue": "TECH-SERVICES",
+        "roleName": "Technology Services"
+      },
+      {
+        "roleValue": "MARKETING-BRANDING",
+        "roleName": "Marketing and Branding Services"
+      },
+      {
+        "roleValue": "DESIGN-AGENCY",
+        "roleName": "Design Agency"
+      }
+    ]
+  }
+]

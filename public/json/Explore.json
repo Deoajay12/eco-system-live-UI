@@ -1,0 +1,175 @@
+[
+  {
+    "filtername": "Startups ",
+    "submenues": [
+      { "submenunames": "Raise Funds", "path": "Funding" },
+      {
+        "submenunames": "Access New Markets / Explore New Markets / Market Access",
+        "path": "Market"
+      },
+      {
+        "submenunames": "Leverage Support Services / Take Advantage of Support Programs /  Benefit from Support Services",
+        "path": "Support"
+      },
+      {
+        "submenunames": "Deliver Innovative solutions to the society",
+        "path": "Innovation"
+      },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": "Ecosystem Stakeholders"
+      },
+      {
+        "submenunames": "Improving my Skill Set / Gaining Startups Insights ",
+        "path": "Literacy"
+      },
+      {
+        "submenunames": "Initiative towards Inclusive Growth",
+        "path": "Equitable Growth"
+      }
+    ]
+  },
+  {
+    "filtername": " Aspirants ",
+    "submenues": [
+        { "submenunames": "Raise Funds", "path": "Funding" },
+        {
+          "submenunames": "Access New Markets / Explore New Markets / Market Access",
+          "path": "Market"
+        },
+        {
+          "submenunames": "Leverage Support Services / Take Advantage of Support Programs /  Benefit from Support Services",
+          "path": "Support"
+        },
+        {
+          "submenunames": "Deliver Innovative solutions to the society",
+          "path": "Innovation"
+        },
+        {
+          "submenunames": "Know your stakeholders / know your ecosystem",
+          "path": "Ecosystem Stakeholders"
+        },
+        {
+          "submenunames": "Improving my Skill Set / Gaining Startups Insights ",
+          "path": "Literacy"
+        },
+        {
+          "submenunames": "Initiative towards Inclusive Growth",
+          "path": "Equitable Growth"
+        }
+      ]
+  },
+  {
+    "filtername": " investors ",
+    "submenues": [
+      { "submenunames": "Invest in Tamil Nadu startups", "path": "" },
+      {
+        "submenunames": "Learn Angel Investing",
+        "path": ""
+      },
+      {
+        "submenunames": "Leverage Support Services / Take Advantage of Support Programs /  Benefit from Support Services",
+        "path": ""
+      },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      },
+      {
+        "submenunames": "Improving my Skill Set / Gaining Startups Insights ",
+        "path": ""
+      },
+      {
+        "submenunames": "Initiative towards Inclusive Growth",
+        "path": ""
+      }
+    ]
+  },
+  {
+    "filtername": " Incubators / Accelerators ",
+    "submenues": [
+      { "submenunames": "Raise funding for your incubator", "path": "" },
+      {
+        "submenunames": "Mentor early stage founders",
+        "path": ""
+      },
+      {
+        "submenunames": "Partner with StartupTN",
+        "path": ""
+      },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      }
+    ]
+  },
+  {
+    "filtername": " Startup Service Provider ",
+    "submenues": [
+      { "submenunames": "Partner with StartupTN", "path": "" },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      },
+      {
+        "submenunames": "Educate startup founders and aspirants",
+        "path": ""
+      },
+      {
+        "submenunames": "Deliver Innovative solutions to the society",
+        "path": ""
+      }
+    ]
+  },
+  {
+    "filtername": " Mentor/SME ",
+    "submenues": [
+      { "submenunames": "Mentor early stage founders", "path": "" },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      },
+      {
+        "submenunames": "Educate Founders on various stages of setting up a startup",
+        "path": ""
+      }
+    ]
+  },
+  {
+    "filtername": " Innovators",
+    "submenues": [
+      { "submenunames": "Mentor early stage founders", "path": "" },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      },
+      {
+        "submenunames": "Educate founders on IP & Trademarks",
+        "path": ""
+      },
+      {
+        "submenunames": "Deliver Innovative solutions to the society",
+        "path": ""
+      }
+    ]
+  },
+  {
+    "filtername": " Ecosystem Enabler",
+    "submenues": [
+      { "submenunames": "Invest in Tamil Nadu startups", "path": "" },
+      {
+        "submenunames": "Know your stakeholders / know your ecosystem",
+        "path": ""
+      },
+      {
+        "submenunames": "Educate Founders on various stages of setting up a startup",
+        "path": ""
+      },
+      {
+        "submenunames": "Partner with StartupTN",
+        "path": ""
+      }
+    ]
+  }
+  
+]
